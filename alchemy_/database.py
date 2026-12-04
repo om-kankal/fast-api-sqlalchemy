@@ -1,7 +1,7 @@
 from sqlalchemy.orm import declarative_base, sessionmaker
 from sqlalchemy import create_engine
 
-engine = create_engine("postgresql://postgres:mypostgresqlpassword@localhost/trial-fastapi", echo=True)
+engine = create_engine("postgresql://User_Name:Password@localhost/DataBase_Name", echo=True)
 
 Base = declarative_base()
 
